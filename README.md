@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 This Autonomous micro-mobility simulation has been developed by the MIT Media Lab - [CityScience](https://www.media.mit.edu/groups/city-science/overview/)  group.
 
 ## Documentation website available [here!](https://micro-mobility-abm.netlify.app/)
